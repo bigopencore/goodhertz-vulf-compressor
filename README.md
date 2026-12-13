@@ -123,3 +123,4 @@ Open the preset menu and choose the init or default entry, which restores factor
 Goodhertz Vulf Compressor is a commercial plugin developed by Goodhertz, Inc. Vulf and related marks belong to their respective owners. Windows, VST, VST3, and AAX are trademarks of their respective companies. Plugin behavior and licensing follow Goodhertz documentation for the installed version.
 
 <!-- m:1bb1a0a912 -->
+
